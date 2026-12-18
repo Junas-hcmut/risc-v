@@ -1,0 +1,422 @@
+
+apps.elf:	file format elf32-littleriscv
+
+Disassembly of section .text:
+
+80000000 <_start>:
+80000000: 37 04 00 40  	lui	s0, 0x40000
+80000004: b7 14 00 40  	lui	s1, 0x40001
+80000008: 37 29 00 40  	lui	s2, 0x40002
+8000000c: b7 39 00 40  	lui	s3, 0x40003
+80000010: 37 41 00 84  	lui	sp, 0x84004
+80000014: b7 0f 00 84  	lui	t6, 0x84000
+80000018: 93 02 f0 03  	addi	t0, zero, 0x3f
+8000001c: 23 a0 5f 00  	sw	t0, 0x0(t6)
+80000020: 93 02 60 00  	addi	t0, zero, 0x6
+80000024: 23 a2 5f 00  	sw	t0, 0x4(t6)
+80000028: 93 02 b0 05  	addi	t0, zero, 0x5b
+8000002c: 23 a4 5f 00  	sw	t0, 0x8(t6)
+80000030: 93 02 f0 04  	addi	t0, zero, 0x4f
+80000034: 23 a6 5f 00  	sw	t0, 0xc(t6)
+80000038: 93 02 60 06  	addi	t0, zero, 0x66
+8000003c: 23 a8 5f 00  	sw	t0, 0x10(t6)
+80000040: 93 02 d0 06  	addi	t0, zero, 0x6d
+80000044: 23 aa 5f 00  	sw	t0, 0x14(t6)
+80000048: 93 02 d0 07  	addi	t0, zero, 0x7d
+8000004c: 23 ac 5f 00  	sw	t0, 0x18(t6)
+80000050: 93 02 70 00  	addi	t0, zero, 0x7
+80000054: 23 ae 5f 00  	sw	t0, 0x1c(t6)
+80000058: 93 02 f0 07  	addi	t0, zero, 0x7f
+8000005c: 23 a0 5f 02  	sw	t0, 0x20(t6)
+80000060: 93 02 f0 06  	addi	t0, zero, 0x6f
+80000064: 23 a2 5f 02  	sw	t0, 0x24(t6)
+80000068: 93 02 70 07  	addi	t0, zero, 0x77
+8000006c: 23 a0 5f 04  	sw	t0, 0x40(t6)
+80000070: 93 02 e0 05  	addi	t0, zero, 0x5e
+80000074: 23 a2 5f 04  	sw	t0, 0x44(t6)
+80000078: 23 a4 5f 04  	sw	t0, 0x48(t6)
+8000007c: 23 a6 0f 04  	sw	zero, 0x4c(t6)
+80000080: 93 02 d0 06  	addi	t0, zero, 0x6d
+80000084: 23 a8 5f 04  	sw	t0, 0x50(t6)
+80000088: 93 02 c0 01  	addi	t0, zero, 0x1c
+8000008c: 23 aa 5f 04  	sw	t0, 0x54(t6)
+80000090: 93 02 c0 07  	addi	t0, zero, 0x7c
+80000094: 23 ac 5f 04  	sw	t0, 0x58(t6)
+80000098: 23 ae 0f 04  	sw	zero, 0x5c(t6)
+8000009c: 93 02 30 07  	addi	t0, zero, 0x73
+800000a0: 23 a0 5f 06  	sw	t0, 0x60(t6)
+800000a4: 93 02 00 05  	addi	t0, zero, 0x50
+800000a8: 23 a2 5f 06  	sw	t0, 0x64(t6)
+800000ac: 93 02 f0 03  	addi	t0, zero, 0x3f
+800000b0: 23 a4 5f 06  	sw	t0, 0x68(t6)
+800000b4: 93 02 e0 05  	addi	t0, zero, 0x5e
+800000b8: 23 a6 5f 06  	sw	t0, 0x6c(t6)
+800000bc: 93 02 70 06  	addi	t0, zero, 0x67
+800000c0: 23 a8 5f 06  	sw	t0, 0x70(t6)
+800000c4: 93 02 c0 01  	addi	t0, zero, 0x1c
+800000c8: 23 aa 5f 06  	sw	t0, 0x74(t6)
+800000cc: 93 02 c0 05  	addi	t0, zero, 0x5c
+800000d0: 23 ac 5f 06  	sw	t0, 0x78(t6)
+800000d4: 93 02 80 07  	addi	t0, zero, 0x78
+800000d8: 23 ae 5f 06  	sw	t0, 0x7c(t6)
+800000dc: 23 a0 0f 10  	sw	zero, 0x100(t6)
+800000e0: 23 a2 0f 10  	sw	zero, 0x104(t6)
+800000e4: 23 a4 0f 10  	sw	zero, 0x108(t6)
+800000e8: 23 a6 0f 10  	sw	zero, 0x10c(t6)
+800000ec: 93 0a 00 00  	addi	s5, zero, 0x0
+800000f0: 13 0b 00 00  	addi	s6, zero, 0x0
+800000f4: 93 0b 00 00  	addi	s7, zero, 0x0
+800000f8: 13 0c 00 00  	addi	s8, zero, 0x0
+800000fc: 93 0c 00 00  	addi	s9, zero, 0x0
+80000100: 13 0d 00 00  	addi	s10, zero, 0x0
+80000104: 23 ac 04 00  	sw	zero, 0x18(s1)
+80000108: 23 ae 04 00  	sw	zero, 0x1c(s1)
+
+8000010c <main_loop>:
+8000010c: 83 22 09 00  	lw	t0, 0x0(s2)
+80000110: 13 fa f2 1f  	andi	s4, t0, 0x1ff
+80000114: 03 a3 09 00  	lw	t1, 0x0(s3)
+80000118: 13 73 f3 00  	andi	t1, t1, 0xf
+8000011c: 93 43 fd ff  	xori	t2, s10, -0x1
+80000120: b3 7d 73 00  	and	s11, t1, t2
+80000124: 13 0d 03 00  	addi	s10, t1, 0x0
+80000128: 13 9e 9a 00  	slli	t3, s5, 0x9
+8000012c: 33 6e 4e 01  	or	t3, t3, s4
+80000130: 23 20 c4 01  	sw	t3, 0x0(s0)
+80000134: 93 f2 8d 00  	andi	t0, s11, 0x8
+80000138: 63 86 02 00  	beq	t0, zero, 0x80000144 <no_app_change>
+8000013c: 93 ca 1a 00  	xori	s5, s5, 0x1
+80000140: 13 0b 00 00  	addi	s6, zero, 0x0
+
+80000144 <no_app_change>:
+80000144: 63 9a 0a 18  	bne	s5, zero, 0x800002d8 <app_sqrt>
+80000148: 93 f2 4d 00  	andi	t0, s11, 0x4
+8000014c: 63 86 02 00  	beq	t0, zero, 0x80000158 <no_clear>
+80000150: 13 0b 00 00  	addi	s6, zero, 0x0
+80000154: 6f f0 9f fb  	jal	zero, 0x8000010c <main_loop>
+
+80000158 <no_clear>:
+80000158: 93 02 10 00  	addi	t0, zero, 0x1
+8000015c: 63 06 5b 04  	beq	s6, t0, 0x800001a8 <step_op>
+80000160: 93 02 20 00  	addi	t0, zero, 0x2
+80000164: 63 0a 5b 08  	beq	s6, t0, 0x800001f8 <step_b>
+80000168: 93 02 30 00  	addi	t0, zero, 0x3
+8000016c: 63 04 5b 0c  	beq	s6, t0, 0x80000234 <step_res>
+
+80000170 <step_a>:
+80000170: 13 15 7a 01  	slli	a0, s4, 0x17
+80000174: 13 55 75 41  	srai	a0, a0, 0x17
+80000178: 93 f2 1d 00  	andi	t0, s11, 0x1
+8000017c: 63 88 02 00  	beq	t0, zero, 0x8000018c <show_a>
+80000180: 93 0b 05 00  	addi	s7, a0, 0x0
+80000184: 13 0b 10 00  	addi	s6, zero, 0x1
+80000188: 6f f0 5f f8  	jal	zero, 0x8000010c <main_loop>
+
+8000018c <show_a>:
+8000018c: 93 02 70 07  	addi	t0, zero, 0x77
+80000190: 23 aa 54 00  	sw	t0, 0x14(s1)
+80000194: 23 a8 04 00  	sw	zero, 0x10(s1)
+80000198: 93 85 04 00  	addi	a1, s1, 0x0
+8000019c: 13 06 40 00  	addi	a2, zero, 0x4
+800001a0: ef 00 c0 2e  	jal	ra, 0x8000048c <disp_signed>
+800001a4: 6f f0 9f f6  	jal	zero, 0x8000010c <main_loop>
+
+800001a8 <step_op>:
+800001a8: 13 73 3a 00  	andi	t1, s4, 0x3
+800001ac: 93 f2 1d 00  	andi	t0, s11, 0x1
+800001b0: 63 88 02 00  	beq	t0, zero, 0x800001c0 <show_op>
+800001b4: 93 0c 03 00  	addi	s9, t1, 0x0
+800001b8: 13 0b 20 00  	addi	s6, zero, 0x2
+800001bc: 6f f0 1f f5  	jal	zero, 0x8000010c <main_loop>
+
+800001c0 <show_op>:
+800001c0: 13 13 43 00  	slli	t1, t1, 0x4
+800001c4: b7 03 00 84  	lui	t2, 0x84000
+800001c8: b3 83 63 00  	add	t2, t2, t1
+800001cc: 83 a2 03 04  	lw	t0, 0x40(t2)
+800001d0: 23 aa 54 00  	sw	t0, 0x14(s1)
+800001d4: 83 a2 43 04  	lw	t0, 0x44(t2)
+800001d8: 23 a8 54 00  	sw	t0, 0x10(s1)
+800001dc: 83 a2 83 04  	lw	t0, 0x48(t2)
+800001e0: 23 a6 54 00  	sw	t0, 0xc(s1)
+800001e4: 83 a2 c3 04  	lw	t0, 0x4c(t2)
+800001e8: 23 a4 54 00  	sw	t0, 0x8(s1)
+800001ec: 23 a2 04 00  	sw	zero, 0x4(s1)
+800001f0: 23 a0 04 00  	sw	zero, 0x0(s1)
+800001f4: 6f f0 9f f1  	jal	zero, 0x8000010c <main_loop>
+
+800001f8 <step_b>:
+800001f8: 13 15 7a 01  	slli	a0, s4, 0x17
+800001fc: 13 55 75 41  	srai	a0, a0, 0x17
+80000200: 93 f2 1d 00  	andi	t0, s11, 0x1
+80000204: 63 8a 02 00  	beq	t0, zero, 0x80000218 <show_b>
+80000208: 13 0c 05 00  	addi	s8, a0, 0x0
+8000020c: ef 00 c0 0f  	jal	ra, 0x80000308 <compute>
+80000210: 13 0b 30 00  	addi	s6, zero, 0x3
+80000214: 6f f0 9f ef  	jal	zero, 0x8000010c <main_loop>
+
+80000218 <show_b>:
+80000218: 93 02 c0 07  	addi	t0, zero, 0x7c
+8000021c: 23 aa 54 00  	sw	t0, 0x14(s1)
+80000220: 23 a8 04 00  	sw	zero, 0x10(s1)
+80000224: 93 85 04 00  	addi	a1, s1, 0x0
+80000228: 13 06 40 00  	addi	a2, zero, 0x4
+8000022c: ef 00 00 26  	jal	ra, 0x8000048c <disp_signed>
+80000230: 6f f0 df ed  	jal	zero, 0x8000010c <main_loop>
+
+80000234 <step_res>:
+80000234: b7 0f 00 84  	lui	t6, 0x84000
+80000238: 93 f2 1d 00  	andi	t0, s11, 0x1
+8000023c: 63 86 02 00  	beq	t0, zero, 0x80000248 <res_no_new>
+80000240: 13 0b 00 00  	addi	s6, zero, 0x0
+80000244: 6f f0 9f ec  	jal	zero, 0x8000010c <main_loop>
+
+80000248 <res_no_new>:
+80000248: 93 f2 2d 00  	andi	t0, s11, 0x2
+8000024c: 63 88 02 00  	beq	t0, zero, 0x8000025c <res_show>
+80000250: 03 a3 cf 10  	lw	t1, 0x10c(t6)
+80000254: 13 43 13 00  	xori	t1, t1, 0x1
+80000258: 23 a6 6f 10  	sw	t1, 0x10c(t6)
+
+8000025c <res_show>:
+8000025c: 83 a2 8f 10  	lw	t0, 0x108(t6)
+80000260: 63 84 02 02  	beq	t0, zero, 0x80000288 <res_ok>
+80000264: 93 02 90 07  	addi	t0, zero, 0x79
+80000268: 23 aa 54 00  	sw	t0, 0x14(s1)
+8000026c: 93 02 00 05  	addi	t0, zero, 0x50
+80000270: 23 a8 54 00  	sw	t0, 0x10(s1)
+80000274: 23 a6 54 00  	sw	t0, 0xc(s1)
+80000278: 23 a4 04 00  	sw	zero, 0x8(s1)
+8000027c: 23 a2 04 00  	sw	zero, 0x4(s1)
+80000280: 23 a0 04 00  	sw	zero, 0x0(s1)
+80000284: 6f f0 9f e8  	jal	zero, 0x8000010c <main_loop>
+
+80000288 <res_ok>:
+80000288: 93 02 30 00  	addi	t0, zero, 0x3
+8000028c: 63 8c 5c 00  	beq	s9, t0, 0x800002a4 <res_div>
+80000290: 03 a5 0f 10  	lw	a0, 0x100(t6)
+80000294: 93 85 04 00  	addi	a1, s1, 0x0
+80000298: 13 06 60 00  	addi	a2, zero, 0x6
+8000029c: ef 00 00 1f  	jal	ra, 0x8000048c <disp_signed>
+800002a0: 6f f0 df e6  	jal	zero, 0x8000010c <main_loop>
+
+800002a4 <res_div>:
+800002a4: 03 a3 cf 10  	lw	t1, 0x10c(t6)
+800002a8: 63 18 03 00  	bne	t1, zero, 0x800002b8 <res_rem>
+800002ac: 93 02 70 06  	addi	t0, zero, 0x67
+800002b0: 03 a5 0f 10  	lw	a0, 0x100(t6)
+800002b4: 6f 00 c0 00  	jal	zero, 0x800002c0 <res_div_show>
+
+800002b8 <res_rem>:
+800002b8: 93 02 00 05  	addi	t0, zero, 0x50
+800002bc: 03 a5 4f 10  	lw	a0, 0x104(t6)
+
+800002c0 <res_div_show>:
+800002c0: 23 aa 54 00  	sw	t0, 0x14(s1)
+800002c4: 23 a8 04 00  	sw	zero, 0x10(s1)
+800002c8: 93 85 04 00  	addi	a1, s1, 0x0
+800002cc: 13 06 40 00  	addi	a2, zero, 0x4
+800002d0: ef 00 c0 1b  	jal	ra, 0x8000048c <disp_signed>
+800002d4: 6f f0 9f e3  	jal	zero, 0x8000010c <main_loop>
+
+800002d8 <app_sqrt>:
+800002d8: 13 05 0a 00  	addi	a0, s4, 0x0
+800002dc: 93 85 c4 00  	addi	a1, s1, 0xc
+800002e0: 13 06 30 00  	addi	a2, zero, 0x3
+800002e4: ef 00 80 1a  	jal	ra, 0x8000048c <disp_signed>
+800002e8: 93 02 80 04  	addi	t0, zero, 0x48
+800002ec: 23 a4 54 00  	sw	t0, 0x8(s1)
+800002f0: 13 05 0a 00  	addi	a0, s4, 0x0
+800002f4: ef 00 00 15  	jal	ra, 0x80000444 <isqrt>
+800002f8: 93 85 04 00  	addi	a1, s1, 0x0
+800002fc: 13 06 20 00  	addi	a2, zero, 0x2
+80000300: ef 00 c0 18  	jal	ra, 0x8000048c <disp_signed>
+80000304: 6f f0 9f e0  	jal	zero, 0x8000010c <main_loop>
+
+80000308 <compute>:
+80000308: 13 01 c1 ff  	addi	sp, sp, -0x4
+8000030c: 23 20 11 00  	sw	ra, 0x0(sp)
+80000310: b7 0f 00 84  	lui	t6, 0x84000
+80000314: 23 a4 0f 10  	sw	zero, 0x108(t6)
+80000318: 23 a6 0f 10  	sw	zero, 0x10c(t6)
+8000031c: 93 02 10 00  	addi	t0, zero, 0x1
+80000320: 63 80 5c 02  	beq	s9, t0, 0x80000340 <c_sub>
+80000324: 93 02 20 00  	addi	t0, zero, 0x2
+80000328: 63 82 5c 02  	beq	s9, t0, 0x8000034c <c_mul>
+8000032c: 93 02 30 00  	addi	t0, zero, 0x3
+80000330: 63 8a 5c 02  	beq	s9, t0, 0x80000364 <c_div>
+80000334: 33 83 8b 01  	add	t1, s7, s8
+80000338: 23 a0 6f 10  	sw	t1, 0x100(t6)
+8000033c: 6f 00 00 05  	jal	zero, 0x8000038c <c_end>
+
+80000340 <c_sub>:
+80000340: 33 83 8b 41  	sub	t1, s7, s8
+80000344: 23 a0 6f 10  	sw	t1, 0x100(t6)
+80000348: 6f 00 40 04  	jal	zero, 0x8000038c <c_end>
+
+8000034c <c_mul>:
+8000034c: 13 85 0b 00  	addi	a0, s7, 0x0
+80000350: 93 05 0c 00  	addi	a1, s8, 0x0
+80000354: ef 00 40 04  	jal	ra, 0x80000398 <mul32>
+80000358: b7 0f 00 84  	lui	t6, 0x84000
+8000035c: 23 a0 af 10  	sw	a0, 0x100(t6)
+80000360: 6f 00 c0 02  	jal	zero, 0x8000038c <c_end>
+
+80000364 <c_div>:
+80000364: 63 18 0c 00  	bne	s8, zero, 0x80000374 <c_div_ok>
+80000368: 93 02 10 00  	addi	t0, zero, 0x1
+8000036c: 23 a4 5f 10  	sw	t0, 0x108(t6)
+80000370: 6f 00 c0 01  	jal	zero, 0x8000038c <c_end>
+
+80000374 <c_div_ok>:
+80000374: 13 85 0b 00  	addi	a0, s7, 0x0
+80000378: 93 05 0c 00  	addi	a1, s8, 0x0
+8000037c: ef 00 40 08  	jal	ra, 0x80000400 <sdivmod>
+80000380: b7 0f 00 84  	lui	t6, 0x84000
+80000384: 23 a0 af 10  	sw	a0, 0x100(t6)
+80000388: 23 a2 bf 10  	sw	a1, 0x104(t6)
+
+8000038c <c_end>:
+8000038c: 83 20 01 00  	lw	ra, 0x0(sp)
+80000390: 13 01 41 00  	addi	sp, sp, 0x4
+80000394: 67 80 00 00  	jalr	zero, 0x0(ra)
+
+80000398 <mul32>:
+80000398: 93 02 00 00  	addi	t0, zero, 0x0
+
+8000039c <mul_loop>:
+8000039c: 63 8e 05 00  	beq	a1, zero, 0x800003b8 <mul_end>
+800003a0: 13 f3 15 00  	andi	t1, a1, 0x1
+800003a4: 63 04 03 00  	beq	t1, zero, 0x800003ac <mul_skip>
+800003a8: b3 82 a2 00  	add	t0, t0, a0
+
+800003ac <mul_skip>:
+800003ac: 13 15 15 00  	slli	a0, a0, 0x1
+800003b0: 93 d5 15 00  	srli	a1, a1, 0x1
+800003b4: 6f f0 9f fe  	jal	zero, 0x8000039c <mul_loop>
+
+800003b8 <mul_end>:
+800003b8: 13 85 02 00  	addi	a0, t0, 0x0
+800003bc: 67 80 00 00  	jalr	zero, 0x0(ra)
+
+800003c0 <udivmod>:
+800003c0: 93 02 05 00  	addi	t0, a0, 0x0
+800003c4: 13 05 00 00  	addi	a0, zero, 0x0
+800003c8: 13 03 00 00  	addi	t1, zero, 0x0
+800003cc: 93 03 00 02  	addi	t2, zero, 0x20
+
+800003d0 <udiv_loop>:
+800003d0: 13 13 13 00  	slli	t1, t1, 0x1
+800003d4: 13 de f2 01  	srli	t3, t0, 0x1f
+800003d8: 33 63 c3 01  	or	t1, t1, t3
+800003dc: 93 92 12 00  	slli	t0, t0, 0x1
+800003e0: 13 15 15 00  	slli	a0, a0, 0x1
+800003e4: 63 66 b3 00  	bltu	t1, a1, 0x800003f0 <udiv_skip>
+800003e8: 33 03 b3 40  	sub	t1, t1, a1
+800003ec: 13 65 15 00  	ori	a0, a0, 0x1
+
+800003f0 <udiv_skip>:
+800003f0: 93 83 f3 ff  	addi	t2, t2, -0x1
+800003f4: e3 9e 03 fc  	bne	t2, zero, 0x800003d0 <udiv_loop>
+800003f8: 93 05 03 00  	addi	a1, t1, 0x0
+800003fc: 67 80 00 00  	jalr	zero, 0x0(ra)
+
+80000400 <sdivmod>:
+80000400: 13 01 c1 ff  	addi	sp, sp, -0x4
+80000404: 23 20 11 00  	sw	ra, 0x0(sp)
+80000408: 93 27 05 00  	slti	a5, a0, 0x0
+8000040c: 93 a2 05 00  	slti	t0, a1, 0x0
+80000410: 33 c7 57 00  	xor	a4, a5, t0
+80000414: 63 54 05 00  	bge	a0, zero, 0x8000041c <sd_a_pos>
+80000418: 33 05 a0 40  	sub	a0, zero, a0
+
+8000041c <sd_a_pos>:
+8000041c: 63 d4 05 00  	bge	a1, zero, 0x80000424 <sd_b_pos>
+80000420: b3 05 b0 40  	sub	a1, zero, a1
+
+80000424 <sd_b_pos>:
+80000424: ef f0 df f9  	jal	ra, 0x800003c0 <udivmod>
+80000428: 63 04 07 00  	beq	a4, zero, 0x80000430 <sd_q_pos>
+8000042c: 33 05 a0 40  	sub	a0, zero, a0
+
+80000430 <sd_q_pos>:
+80000430: 63 84 07 00  	beq	a5, zero, 0x80000438 <sd_r_pos>
+80000434: b3 05 b0 40  	sub	a1, zero, a1
+
+80000438 <sd_r_pos>:
+80000438: 83 20 01 00  	lw	ra, 0x0(sp)
+8000043c: 13 01 41 00  	addi	sp, sp, 0x4
+80000440: 67 80 00 00  	jalr	zero, 0x0(ra)
+
+80000444 <isqrt>:
+80000444: 93 02 05 00  	addi	t0, a0, 0x0
+80000448: 13 03 00 00  	addi	t1, zero, 0x0
+8000044c: b7 03 00 40  	lui	t2, 0x40000
+
+80000450 <isq_align>:
+80000450: 63 f6 72 00  	bgeu	t0, t2, 0x8000045c <isq_loop>
+80000454: 93 d3 23 00  	srli	t2, t2, 0x2
+80000458: 6f f0 9f ff  	jal	zero, 0x80000450 <isq_align>
+
+8000045c <isq_loop>:
+8000045c: 63 84 03 02  	beq	t2, zero, 0x80000484 <isq_end>
+80000460: 33 0e 73 00  	add	t3, t1, t2
+80000464: 63 ea c2 01  	bltu	t0, t3, 0x80000478 <isq_zero>
+80000468: b3 82 c2 41  	sub	t0, t0, t3
+8000046c: 13 53 13 00  	srli	t1, t1, 0x1
+80000470: 33 03 73 00  	add	t1, t1, t2
+80000474: 6f 00 80 00  	jal	zero, 0x8000047c <isq_next>
+
+80000478 <isq_zero>:
+80000478: 13 53 13 00  	srli	t1, t1, 0x1
+
+8000047c <isq_next>:
+8000047c: 93 d3 23 00  	srli	t2, t2, 0x2
+80000480: 6f f0 df fd  	jal	zero, 0x8000045c <isq_loop>
+
+80000484 <isq_end>:
+80000484: 13 05 03 00  	addi	a0, t1, 0x0
+80000488: 67 80 00 00  	jalr	zero, 0x0(ra)
+
+8000048c <disp_signed>:
+8000048c: 13 01 c1 ff  	addi	sp, sp, -0x4
+80000490: 23 20 11 00  	sw	ra, 0x0(sp)
+80000494: 93 86 05 00  	addi	a3, a1, 0x0
+80000498: 13 07 06 00  	addi	a4, a2, 0x0
+8000049c: 93 07 00 00  	addi	a5, zero, 0x0
+800004a0: 13 08 05 00  	addi	a6, a0, 0x0
+800004a4: 63 56 08 00  	bge	a6, zero, 0x800004b0 <ds_digit>
+800004a8: 93 07 10 00  	addi	a5, zero, 0x1
+800004ac: 33 08 00 41  	sub	a6, zero, a6
+
+800004b0 <ds_digit>:
+800004b0: 13 05 08 00  	addi	a0, a6, 0x0
+800004b4: 93 05 a0 00  	addi	a1, zero, 0xa
+800004b8: ef f0 9f f0  	jal	ra, 0x800003c0 <udivmod>
+800004bc: 13 08 05 00  	addi	a6, a0, 0x0
+800004c0: b7 02 00 84  	lui	t0, 0x84000
+800004c4: 13 93 25 00  	slli	t1, a1, 0x2
+800004c8: b3 82 62 00  	add	t0, t0, t1
+800004cc: 83 a2 02 00  	lw	t0, 0x0(t0)
+800004d0: 23 a0 56 00  	sw	t0, 0x0(a3)
+800004d4: 93 86 46 00  	addi	a3, a3, 0x4
+800004d8: 13 07 f7 ff  	addi	a4, a4, -0x1
+800004dc: 63 08 07 02  	beq	a4, zero, 0x8000050c <ds_end>
+800004e0: e3 18 08 fc  	bne	a6, zero, 0x800004b0 <ds_digit>
+800004e4: 63 8a 07 00  	beq	a5, zero, 0x800004f8 <ds_fill>
+800004e8: 93 02 00 04  	addi	t0, zero, 0x40
+800004ec: 23 a0 56 00  	sw	t0, 0x0(a3)
+800004f0: 93 86 46 00  	addi	a3, a3, 0x4
+800004f4: 13 07 f7 ff  	addi	a4, a4, -0x1
+
+800004f8 <ds_fill>:
+800004f8: 63 0a 07 00  	beq	a4, zero, 0x8000050c <ds_end>
+800004fc: 23 a0 06 00  	sw	zero, 0x0(a3)
+80000500: 93 86 46 00  	addi	a3, a3, 0x4
+80000504: 13 07 f7 ff  	addi	a4, a4, -0x1
+80000508: 6f f0 1f ff  	jal	zero, 0x800004f8 <ds_fill>
+
+8000050c <ds_end>:
+8000050c: 83 20 01 00  	lw	ra, 0x0(sp)
+80000510: 13 01 41 00  	addi	sp, sp, 0x4
+80000514: 67 80 00 00  	jalr	zero, 0x0(ra)
